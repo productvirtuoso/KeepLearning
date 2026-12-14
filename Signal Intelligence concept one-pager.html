@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Signal Intelligence concept one-pager</title>
+<meta name="claude:search" content="A one-page concept read-out for senior leadership on Signal Intelligence, a decision-support tool that keeps a book of work current with the market. A flow diagram shows four inputs converging into one line that runs through signal, insight and decision to execution, with a governance band beneath. Short blocks cover why now, what each finding carries and what the tool does not do. A clean, near-monochrome executive one-pager, also called a leave-behind or concept brief.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&display=swap" rel="stylesheet">
+<style>
+:root{/* One sheet. A single blue line carries the concept: four inputs converge, run through three steps, split into two outcomes. Everything else is quiet navy on cool white, left-aligned. */
+--paper:#F1F4F8;--sheet:#FFFFFF;--ink:#10233F;--mute:#586980;--line:#D2DAE5;--soft:#EDF1F6;--accent:#1657D9;
+--display:"Instrument Sans","Helvetica Neue",Arial,sans-serif;--body:"Instrument Sans","Helvetica Neue",Arial,sans-serif;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#0A111B;--sheet:#101A28;--ink:#E9EEF5;--mute:#97A6BA;--line:#2A3A52;--soft:#182437;--accent:#7CA9FF;color-scheme:dark}}
+:root[data-theme="dark"]{--paper:#0A111B;--sheet:#101A28;--ink:#E9EEF5;--mute:#97A6BA;--line:#2A3A52;--soft:#182437;--accent:#7CA9FF;color-scheme:dark}
+*,*::before,*::after{box-sizing:border-box}*{min-width:0}
+html{font-size:16px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 .94rem/1.45 var(--body)}
+h1,h2,h3,p,ul,figure{margin:0}ul{padding:0;list-style:none}h1,h2,h3{text-wrap:balance}
+.sheet{max-width:78rem;margin:1rem auto;padding:1.7rem 2.75rem 1.4rem;background:var(--sheet);border:1px solid var(--line);display:flex;flex-direction:column;gap:1.75rem}
+.disp{font-family:var(--display);font-stretch:84%;font-weight:600}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media screen and (max-width:1079.98px){.sheet{margin:.75rem;padding:1.5rem 1.5rem 1.25rem;gap:1.75rem}}
+@media screen and (max-width:599.98px){.sheet{margin:0;border:0;padding:1.25rem 1rem}}
+@page{size:letter landscape;margin:.4in}
+@media print{:root:root{--paper:#fff;--sheet:#fff;--ink:#10233F;--mute:#586980;--line:#D2DAE5;--soft:#EDF1F6;--accent:#1657D9;color-scheme:light}html{font-size:13.3px}body{print-color-adjust:exact;-webkit-print-color-adjust:exact}.sheet{margin:0;border:0;padding:0;max-width:none;gap:1.5rem}}
+</style>
+</head>
+<body>
+<main class="sheet">
+
+<style>
+.top{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding-bottom:.55rem;border-bottom:2px solid var(--ink)}
+.top .brand{font-size:1.02rem;font-weight:600}
+.top .kind{color:var(--mute);font-size:.86rem}
+.lead{display:grid;grid-template-columns:1fr;gap:1.6rem}
+.lead h1{font-size:2.05rem;line-height:1.05;letter-spacing:-.012em;max-width:19em}
+.deck{margin-top:.85rem;font-size:1.16rem;line-height:1.38;max-width:35em}
+.pri .lab{color:var(--mute);font-size:.86rem;margin-bottom:.5rem}
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.3rem}
+.tiles li{border:1px solid var(--line);padding:.5rem .6rem;font-weight:600;font-size:.92rem;overflow-wrap:anywhere}
+.scale{margin-top:.3rem;padding:.5rem .6rem;background:var(--ink);color:var(--sheet);font-weight:600;font-size:.92rem}
+.pri .note{margin-top:.6rem;font-size:.92rem}
+@media (min-width:1080px),print{
+.lead{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:3.5rem;align-items:end}
+.lead h1{font-size:2.7rem}
+}
+@media screen and (max-width:599.98px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.deck{font-size:1.06rem}}
+</style>
+<header class="top">
+  <p class="brand">Citi Signal Intelligence</p>
+  <p class="kind">Concept read-out</p>
+</header>
+
+<section class="lead">
+  <div>
+    <h1 class="disp">Signal Intelligence keeps every investment current with the market</h1>
+    <p class="deck">It reads four inputs together, as they change, and shows which investments in the Book of Work to move, and when.</p>
+  </div>
+  <aside class="pri" aria-label="2027 priorities">
+    <p class="lab">In service of Pam Habner’s 2027 priorities</p>
+    <ul class="tiles"><li>Products</li><li>Customers</li><li>Partners</li><li>Loyalty</li></ul>
+    <p class="scale">Scale: create the capacity to reinvest</p>
+    <p class="note">Getting there depends on where every dollar goes, and when.</p>
+  </aside>
+</section>
+
+<style>
+.fig{display:flex;flex-direction:column;gap:1.1rem}
+.fig figcaption{font-size:1.3rem;line-height:1.1}
+.rl{font-size:.84rem;line-height:1.3;color:var(--mute);font-weight:500;padding-bottom:.4rem}
+.who{color:var(--ink);font-weight:600}
+.ins,.outs{display:grid}
+.ins li,.outs li{position:relative;display:flex;flex-direction:column;justify-content:center;gap:.1rem}
+.ins b,.outs b{font-family:var(--display);font-stretch:88%;font-weight:600;font-size:1.02rem;line-height:1.2}
+.ins span,.outs span{color:var(--mute);font-size:.84rem;line-height:1.3}
+.join{position:relative;color:var(--accent)}
+.join svg{display:none}
+.flow{position:relative;display:grid;grid-template-columns:2fr 1fr;min-height:13.5rem}
+.flow::before{content:"";position:absolute;left:0;right:0;top:50%;height:2.5px;margin-top:-1.25px;background:var(--accent)}
+.grp{position:relative;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr)}
+.grp-ld{border-left:1px dashed var(--line)}
+.who{position:absolute;left:.9rem;right:.9rem;bottom:100%;border-bottom:1px solid var(--ink)}
+.grp-ld .who{border-bottom-width:3px;padding-bottom:calc(.4rem - 2px);font-weight:700}
+.st{display:grid;grid-template-rows:1fr auto 1fr;justify-items:start;padding:0 .9rem}
+.nm{align-self:end;font-size:1.5rem;line-height:1;padding-bottom:.6rem}
+.nd{position:relative;width:1.25rem;height:1.25rem;display:grid;place-items:center start}
+.nd::before{content:"";width:.8rem;height:.8rem;border-radius:50%;background:var(--accent)}
+.st-gate .nd::before{width:1.25rem;height:1.25rem;background:var(--sheet);border:.24rem solid var(--accent)}
+.ds{align-self:start;padding-top:.6rem;font-size:.9rem;line-height:1.36;max-width:17em}
+.rise{position:absolute;width:2.5px;background:var(--accent)}
+.plane{display:grid;grid-template-columns:auto minmax(0,1fr);gap:.4rem 1.1rem;align-items:center;margin-top:1.1rem;padding:.65rem 1rem;background:repeating-linear-gradient(135deg,transparent 0 6px,color-mix(in srgb,var(--ink) 5%,transparent) 6px 7px),var(--soft)}
+.plane .pl{font-weight:600;font-size:.9rem}
+.plane ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.plane li{padding:.1rem .9rem;border-left:1px solid var(--line);font-size:.86rem;line-height:1.3}
+
+/* Wide and print: inputs, flow and outcomes on one row */
+@media (min-width:1080px),print{
+.dg{display:grid;grid-template-columns:minmax(0,17rem) 3.75rem minmax(0,1fr) 3.75rem minmax(0,14rem);grid-template-rows:auto minmax(13.75rem,auto) auto}
+.zl{border-bottom:1px solid var(--ink)}
+.zl-in{grid-area:1/1}.zl-out{grid-area:1/5;padding-left:1.1rem}
+.ins{grid-area:2/1;grid-auto-rows:1fr}.join-in{grid-area:2/2}.flow{grid-area:2/3;min-height:0}.join-out{grid-area:2/4}.outs{grid-area:2/5;grid-auto-rows:1fr}
+.plane{grid-area:3/1/4/6}
+.ins li{padding:.5rem .75rem .5rem 0;border-bottom:1px solid var(--line)}
+.outs li{padding:.5rem 0 .5rem 1.1rem;border-bottom:1px solid var(--line)}
+.ins li:last-child,.outs li:last-child{border-bottom:0}
+.outs li::before{content:"";position:absolute;left:-1px;top:50%;margin-top:-.34rem;border:.34rem solid transparent;border-left:.52rem solid var(--accent);border-right:0}
+.join svg{display:block;position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.join path{fill:none;stroke:currentColor;stroke-width:1.6;vector-effect:non-scaling-stroke}
+.rise{display:none}
+}
+
+/* Panel and tablet: three stacked bands joined by the same line */
+@media screen and (max-width:1079.98px){
+.zl-in{padding-bottom:.2rem}
+.ins{grid-template-columns:repeat(4,minmax(0,1fr));border-bottom:2.5px solid var(--accent)}
+.ins li{justify-content:flex-start;padding:.55rem .7rem .75rem 0}
+.ins li+li{border-left:1px solid var(--line);padding-left:.7rem}
+.join::before{content:"";position:absolute;top:0;bottom:0;width:2.5px;background:var(--accent)}
+.join-in{height:3.7rem}.join-in::before{left:0}
+.join-out{height:1.4rem}.join-out::before{right:0}
+.rise-l{left:0;top:0;height:50%}.rise-r{right:0;top:50%;bottom:0}
+.zl-out{border-top:2.5px solid var(--accent);padding:.7rem 0 .2rem}
+.outs{grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem 1.5rem}
+.outs li{justify-content:flex-start}
+.plane{grid-template-columns:1fr}.plane ul{grid-template-columns:repeat(2,minmax(0,1fr));gap:.45rem 0}
+.plane li:nth-child(odd){border-left:0;padding-left:0}
+}
+
+/* Phone: one column, the line runs down the left edge */
+@media screen and (max-width:599.98px){
+.ins{grid-template-columns:repeat(2,minmax(0,1fr))}
+.ins li:nth-child(odd){border-left:0;padding-left:0}
+.ins li:nth-child(n+3){border-top:1px solid var(--line)}
+.join-in{height:1.2rem}
+.join-in::before,.join-out::before{left:calc(.625rem - 1.25px);right:auto}
+.flow{display:block;min-height:0}
+.flow::before{left:calc(.625rem - 1.25px);right:auto;top:0;bottom:0;width:2.5px;height:auto;margin:0}
+.rise{display:none}
+.grp{display:block}.grp-ld{border-left:0}
+.who,.grp-ld .who{position:static;border-bottom:0;padding:.9rem 0 .15rem 2rem}
+.st{grid-template-columns:1.25rem minmax(0,1fr);grid-template-rows:auto auto;column-gap:.75rem;padding:.4rem 0}
+.nd{grid-area:1/1;place-items:center}
+.nm{grid-area:1/2;align-self:center;padding:0;font-size:1.3rem}
+.ds{grid-area:2/2;padding-top:.15rem;max-width:none}
+.outs{grid-template-columns:1fr}
+.plane ul{grid-template-columns:1fr}.plane li{border-left:0;padding-left:0}
+}
+</style>
+<figure class="fig">
+  <figcaption class="disp">From signal to insight to decision to execution</figcaption>
+  <div class="dg">
+    <p class="rl zl zl-in">Four inputs, read together</p>
+    <ul class="ins">
+      <li><b>External market signals</b><span>Rates, inflation, consumer credit</span></li>
+      <li><b>Internal performance data</b><span>Complaints, portfolio KPIs</span></li>
+      <li><b>Citi policies and strategic priorities</b><span>The guardrails and the 2027 priorities</span></li>
+      <li><b>The Book of Work</b><span>What is funded, planned and in delivery</span></li>
+    </ul>
+    <div class="join join-in" aria-hidden="true"><svg viewBox="0 0 100 400" preserveAspectRatio="none"><path d="M0 50C55 50 45 200 100 200"/><path d="M0 150C55 150 45 200 100 200"/><path d="M0 250C55 250 45 200 100 200"/><path d="M0 350C55 350 45 200 100 200"/></svg></div>
+    <div class="flow">
+      <div class="grp grp-si">
+        <p class="rl who">Signal Intelligence proposes</p>
+        <div class="st"><p class="nm disp">Signal</p><span class="nd"></span><p class="ds">Each input, evaluated as it changes.</p></div>
+        <div class="st"><p class="nm disp">Insight</p><span class="nd"></span><p class="ds">Related signals joined into one finding, with the evidence behind it.</p></div>
+      </div>
+      <div class="grp grp-ld">
+        <p class="rl who">Leadership decides</p>
+        <div class="st st-gate"><p class="nm disp">Decision</p><span class="nd"></span><p class="ds">Set against the Book of Work: accelerate funded work, or strengthen the case for proposed work.</p></div>
+      </div>
+      <i class="rise rise-l" aria-hidden="true"></i><i class="rise rise-r" aria-hidden="true"></i>
+    </div>
+    <div class="join join-out" aria-hidden="true"><svg viewBox="0 0 100 400" preserveAspectRatio="none"><path d="M0 200C55 200 45 100 100 100"/><path d="M0 200C55 200 45 300 100 300"/></svg></div>
+    <p class="rl zl zl-out">Execution</p>
+    <ul class="outs">
+      <li><b>Rebalance the portfolio</b><span>Funded work accelerates. Capacity is reinvested.</span></li>
+      <li><b>Start new initiatives</b><span>Proposed work enters iPDLC.</span></li>
+    </ul>
+    <div class="plane">
+      <p class="pl">At every step</p>
+      <ul>
+        <li>Governed by Citi policy</li>
+        <li>Built on agentic AI and Citi infrastructure</li>
+        <li>Every recommendation links to its source</li>
+        <li>Every insight can be traced and challenged</li>
+      </ul>
+    </div>
+  </div>
+</figure>
+
+<style>
+.pts{display:grid;grid-template-columns:1fr;gap:1.4rem}
+.pts h2{font-family:var(--display);font-stretch:88%;font-size:1.14rem;line-height:1.2;font-weight:600;margin-bottom:.45rem}
+.pts p,.pts li{font-size:.92rem;line-height:1.42}
+.pts p{max-width:36em}
+.pts li{position:relative;padding-left:1rem}
+.pts li+li{margin-top:.2rem}
+.pts li::before{content:"";position:absolute;left:0;top:.66em;width:.5rem;height:1.5px;background:var(--mute)}
+.pts b{font-weight:600}
+@media (min-width:760px),print{.pts{grid-template-columns:repeat(3,minmax(0,1fr));gap:2.4rem}}
+</style>
+<section class="pts">
+  <div>
+    <h2>The market moves faster than the plan</h2>
+    <p>The Book of Work is set once a year. The market moves weekly, and AI is speeding it up. Signal Intelligence moves re-planning out of the annual cycle and into a decision conversation.</p>
+  </div>
+  <div>
+    <h2>Every finding arrives ready for a decision</h2>
+    <ul>
+      <li>The signals and evidence behind it</li>
+      <li>The projects it touches in the Book of Work</li>
+      <li>The impact in dollars, effort and delivery</li>
+      <li>Where capacity can be reinvested</li>
+    </ul>
+  </div>
+  <div>
+    <h2>What it does not do</h2>
+    <ul>
+      <li><b>Approve or fund work.</b> Leadership decides.</li>
+      <li><b>Replace the Book of Work.</b> It keeps it current.</li>
+      <li><b>Build or deliver.</b> New initiatives run through iPDLC.</li>
+    </ul>
+  </div>
+</section>
+
+<style>
+.end{border-top:2px solid var(--ink);padding-top:1rem;display:flex;flex-direction:column;gap:.9rem}
+.end .line{font-size:1.7rem;line-height:1.1;letter-spacing:-.008em}
+.fine{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.2rem 2rem;color:var(--mute);font-size:.8rem}
+@media screen and (max-width:599.98px){.end .line{font-size:1.4rem}}
+</style>
+<footer class="end">
+  <p class="line disp">Signal Intelligence proposes. Leadership decides. That’s Go Mode.</p>
+  <p class="fine"><span>Companion to the Signal Intelligence video, December 2026.</span><span>Proof of concept. Screens in the video use illustrative data.</span></p>
+</footer>
+
+</main>
+</body>
+</html>
